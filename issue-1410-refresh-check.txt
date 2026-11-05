@@ -1,0 +1,2 @@
+Temporary UI regression check for AEM Experience Catalyst issue 1410.
+After this file is staged, committed, and pushed, the Changes panel should refresh automatically.
