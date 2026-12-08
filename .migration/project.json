@@ -5,6 +5,11 @@
       "contentHostUrl": "https://content.da.live/gabrielpoalelungi/test-eds/",
       "previewOrg": "gabrielpoalelungi",
       "previewSite": "test-eds"
+    },
+    "test-eds-bug-a": {
+      "previewOrg": "gabrielpoalelungi",
+      "previewSite": "test-eds-bug-a",
+      "contentHostUrl": "https://content.da.live/gabrielpoalelungi/test-eds-repoless/"
     }
   }
 }
